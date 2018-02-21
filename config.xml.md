@@ -81,7 +81,7 @@ Each image source should be its own `<image>` child element, with the following 
   * `{4}` - The card's SetNumber property (defined in [[setguid.xml]] as the set's position number)
   * `{5}` - The unique identifier for the pack/set the card belongs to (see `packId` in the `<game>` element)
 
-# `<properties>`
+### `<properties>`
 
 Defines how to convert the json card data into OCTGN's custom properties for the game.  Contains individual `<property>` child elements for each OCTGN custom property.
 
@@ -102,13 +102,13 @@ Each `<run>` can also include child `<replace>` elements, which define a find->r
 * `match` - The search string
 * `value` - the replacement string
 
-# `<symbols>`
+### `<symbols>`
 Contains `<symbol>` child elements, each defining one of the symbols used in the OCTGN game definition for use in Rich Text properties.  This will make sure that the symbol formatting is correct when exported to the XML set definitions.  Uses the following attributes:
 * `match` - the search string in the output text, usually how the json card data indicates the symbol
 * `id` - the ID of the symbol used in the OCTGN symbol definition
 * `name` - The name of the symbol, used in OCTGN to display the plain-text representation of the symbol.
 
-# `<sizes>`
+### `<sizes>`
 Contains `<size>` child elements, each defining one of the custom card sizes used in the OCTGN game definition.  This ensures that the card gets the proper size attribute when its exported to XML.  Each `<size>` element includes the `name` attribute, which is the name of the size defined in OCTGN.
 
 Each `<size>` element can include any number of `<match>` child elements, which each define a property value that must to be satisfied for the card to qualify for this size.  NOTE: these match to the the final OCTGN values, NOT the json ones! Uses the following attributes:
